@@ -1,0 +1,141 @@
+{
+  "longitude": -119.7563282,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/Valley+Steel+Construction/data=!4m7!3m6!1s0x80945f885c767eb5:0x788d2f70c64f5004!8m2!3d36.688146!4d-119.7563282!16s%2Fg%2F1v_w2lx9!19sChIJtX52XIhflIARBFBPxnAvjXg?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "8686651417677484036",
+  "title": "Valley Steel Construction",
+  "categories": [
+    "Construction company",
+    "Roofing contractor"
+  ],
+  "category": "Construction company",
+  "address": "3197 S Parkway Dr, Fresno, CA 93725",
+  "open_hours": {
+    "Friday": [
+      "8 AM–8 PM"
+    ],
+    "Monday": [
+      "8 AM–8 PM"
+    ],
+    "Saturday": [
+      "9 AM–6 PM"
+    ],
+    "Sunday": [
+      "9 AM–6 PM"
+    ],
+    "Thursday": [
+      "8 AM–8 PM"
+    ],
+    "Tuesday": [
+      "8 AM–8 PM"
+    ],
+    "Wednesday": [
+      "8 AM–8 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 266-8133",
+  "plus_code": "M6QV+7F Fresno, California",
+  "review_count": 2,
+  "review_rating": 4.5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 1
+  },
+  "latitude": 36.688145999999996,
+  "longtitude": -119.7563282,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NgWGahwbTqRerhFBCiTHOg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=232.64244&pitch=2.1825356&thumbfov=100",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945f885c767eb5:0x788d2f70c64f5004",
+  "street_view_url": "",
+  "place_id": "ChIJtX52XIhflIARBFBPxnAvjXg",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "111999171736548085618",
+    "name": "Valley Steel Construction (Owner)",
+    "link": "https://www.google.com/maps/contrib/111999171736548085618"
+  },
+  "complete_address": {
+    "borough": "Roosevelt",
+    "street": "3197 S Parkway Dr",
+    "city": "Fresno",
+    "postal_code": "93725",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Laura Brown",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUrRwev36sStMpFJebcV9Mj6obYyYRgSW7HvvWt9gBcCmDBsrR-Ag=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "7 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNrcTZYU3JnRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/112448053079792360494/reviews?hl=en-US",
+      "posted_at_unix_micros": 1561253127530385,
+      "updated_at_unix_micros": 1561253127530385,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2019-06-23T01:25:27.530385Z"
+    },
+    {
+      "Name": "F. A. V.",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUe32JyEIByVsHG9LUS-ypUkegyzH84tJcJt8t0NnntzqOx-rFT=s120-c-rp-mo-ba12-br100",
+      "Rating": 4,
+      "Description": "",
+      "Images": null,
+      "When": "9 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURBM0p2bkJnEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 4,
+      "author_url": "https://www.google.com/maps/contrib/113196235750986393015/reviews?hl=en-US",
+      "posted_at_unix_micros": 1512955957810000,
+      "updated_at_unix_micros": 1512955957810000,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2017-12-11T01:32:37.81Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
